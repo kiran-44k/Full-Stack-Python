@@ -1,0 +1,83 @@
+
+.box{
+    height: 350px;
+    width: 530px;
+    background-image: url(k.jpg );
+    background-repeat: no-repeat;
+    padding: auto;
+    margin: auto;
+    /* transform: translate(-50px,50px); */
+    transform: scale(1,1);
+    transform: rotate(0deg);
+    /* animation: spin 2s linear infinite ;  */
+    /* transform: translate(120px);
+    transform: translate(-120px); */
+
+}
+button{
+    color: rgb(20, 3, 3);
+    font-size: 40px;
+    animation: spin 2s linear infinite;
+    background-color: rgb(255, 238, 0);
+    border: 5px solid black;
+    margin: 100px;
+    padding: 50px;
+    
+}
+button:hover{
+    background-color: darkmagenta;
+}
+/* marquee{
+    scrollbar-width: 5px;
+    direction: rtl;
+    height: fit-content;
+} */
+p{
+    text-align: center;
+    /* animation: start;
+    animation-duration: 2s ;
+    animation-timing-function:  ease;
+    animation-iteration-count: infinite;
+    animation-delay: 0.2s; */
+    padding-top: 50px;
+     animation: start 2s ease infinite ; 
+}
+h2{
+    animation: starts 2s ease infinite ;
+    margin-right: 500px;  
+}
+h2:hover,p:hover{
+    color: rgb(16, 205, 238);
+}
+@keyframes spin {
+   from {
+        margin: 150px;
+        padding: auto;
+        transform: rotate(0deg);
+    }
+
+   to {
+        padding: auto;
+        transform: rotate(360deg);
+    }
+}
+@keyframes start {
+    from{
+        margin-left: 100%;
+        transform: rotate(54deg);
+    }
+    to{
+        margin-right: 50%;
+    }
+    
+}
+@keyframes starts {
+    from{
+        margin-right: 100%;
+        transform: rotate(54deg);
+    }
+    to{
+        margin-left: 50%;
+    }
+    
+}

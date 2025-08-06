@@ -1,0 +1,106 @@
+/*ol .first,
+ul .first{
+    background-color: aqua;
+}*/
+li {
+    list-style: none;
+    border-radius: 2000px;
+    margin: 2px;
+    border: #eb0619;
+}
+
+ol {
+    border: 10px;
+    margin: auto;
+}
+
+li:first-child {
+    background-color: blue;
+    text-transform: uppercase;
+    border-radius: 100px;
+    max-width: 100px;
+    margin-left: 2px;
+}
+
+li:last-child {
+    color: #ca0873;
+    border-radius: 180px;
+    max-width: 100px;
+}
+
+li:nth-child(even) {
+    background-color: rgb(14, 224, 45);
+    padding: 2px;
+    border-radius: 180px;
+    max-width: 100px;
+}
+
+li:nth-child(3) {
+    background-color: #eb0619;
+    max-width: 100px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:link {
+    color: #700404c6;
+    font-size: 70px;
+    background-color: burlywood;
+}
+
+a:visited {
+    color: black;
+}
+
+
+a:hover {
+    color: rgb(6, 206, 2);
+}
+
+a:active {
+    font-size: 100px;
+}
+
+#para::first-letter {
+    font-size: 40px;
+    color: red;
+}
+
+#para::first-line {
+    background-color: rgb(195, 221, 5);
+}
+
+span {
+    font-style: italic;
+    color: rgb(194, 67, 16);
+}
+
+#para::before {
+    content: "Python is fun 😍";
+    color: chocolate;
+    font-size: 20px;
+}
+
+#para::after {
+    content: "❌❌❌❌❌❌";
+}
+
+.heart {
+    font-size: 500px;
+    border-radius: none;
+    display: inline-block;
+    animation: spin 2s linear infinite;
+
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

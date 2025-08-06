@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+          background-color: rgb(211, 211, 211);
+          width: 300px;
+          border: 15px solid rgb(0, 2, 128);
+          padding: 50px;
+          margin: 20px;
+        }
+        </style>
+</head>
+<body>
+    <center>
+    <div>
+        <form>
+            <fieldset>
+                <legend>Students Information</legend>
+            <label>Name :</label> <input type="text" placeholder="username"/><br><br>
+            <label>Email :</label> <input type="email" placeholder="example@gmail.com"/><br><br>
+            <label>Password:</label><input type="password" placeholder="password"/><br><br>
+            <label>Gender:</label><input type="radio" placeholder="Male">Male 
+            <input type="radio" placeholder="Female">Female<br><br>
+            <label>Date-of-Birth</label><input type="date"/><br><br>
+            <label>Mobile:</label><input type="text" placeholder="xxxxxxxxxx"/></fieldset><br><br>
+            <fieldset>
+                <legend>Academics & Courses</legend>
+            <label>Programming Languages:</label><br>
+            <input type="checkbox" /> Python<br>
+            <input type="checkbox" /> Java<br>
+            <input type="checkbox" /> DBMS<br>
+            <input type="checkbox" /> Frontend(Html,css,js)<br><br>
+            <label>upload-file:</label><input type="file"><br><br>
+            <label>Academic Percentage</label><input type="range" value="24" min="1" max="100" oninput="this.nextElementSibling.value = this.value">
+            <output>25</output><br><br>
+            <label>Student Review</label><textarea></textarea><br>
+            <LABEL for="months">Months</LABEL>
+            <select id="months">
+                <option value="january">January</option>
+                <option value="january">February</option>
+                <option value="january">March</option>
+                <option value="january">April</option>
+                <option value="january">May</option>
+                <option value="january">June</option>
+                <option value="january">July</option>
+                <option value="january">August</option>
+                <option value="january">September</option>
+                <option value="january">October</option>
+                <option value="january">November</option>
+                <option value="january">December</option>
+            </select><br></fieldset><br/>
+            <!--anchor tag-->
+            <a href="https://www.google.com/" target="_blank">Submit</a><br>
+            <a href="19.html" target="_blank">19 </a><br>
+            
+        </div><br>
+        </center>
+</body>
+</html>

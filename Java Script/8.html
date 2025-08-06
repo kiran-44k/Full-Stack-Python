@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API</title>
+    <style>
+        body{
+            background-color: rgb(218, 180, 218);
+        }
+        .product-card{
+            align-items: center;
+            display: grid;
+            margin: 5px;
+            padding: 10px;
+            gap: 5px;
+            grid-template-rows: repeat(2,1fr);
+            grid-template-columns: repeat(4,1fr);
+        }
+    </style>
+</head>
+<body>
+    <div class="random">
+        <div class="box">
+            <p id="ki">
+            
+            </p>
+            <button class="btn">Generate Joke</button>
+        </div>
+    </div><br><br>
+    <table border="1" >
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Message</th>
+        </tr>
+        <!-- <tr>
+            <td>1.</td>
+            <td>Chintu</td>
+            <td>javaScript</td>
+            <td>CSE</td>
+        </tr> -->
+        <tbody class="t-body">
+
+        </tbody>
+        
+    </table><br><br><br>
+
+
+    <h1>Product List</h1>
+    <div class="product-card">
+        <div class="product-items"></div>
+    </div>
+
+
+
+    <script src="8.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block title  %}
+    <title>Home Page</title>
+    {% endblock %}
+</head>
+<body>
+    {% block content %}
+    {% if user.is_authenticated %}
+    <h1>Welcome to Django</h1>
+
+    {% else %}
+    <h1>Login</h1>
+    <a href="{%url 'about' %}">About</a>
+
+  <form method="POST" action="{% url 'home' %}">
+    {% csrf_token %}
+    <div class="mb-3">
+      <input type="text" class="form-control" name="username" placeholder="username">
+    </div>
+  <div class="mb-3">
+    
+    <input type="password" class="form-control" name="password" placeholder="password">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+   
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>
+  </form>
+
+  {% endif %}
+  {% endblock %}
+    
+  
+</body>
+</html>
